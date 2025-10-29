@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Bestie!</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace; /* Playful, typewriter feel */
+            background: linear-gradient(135deg, #ffb3ba, #ffdfba); /* Soft pastel pink gradient */
+            color: #d63384; /* Deep pink text */
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.8); /* Semi-transparent white box */
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        p {
+            font-size: 1.5em;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+        .hearts {
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            pointer-events: none;
+            z-index: -1;
+        }
+        .heart {
+            position: absolute;
+            color: #ff69b4; /* Hot pink hearts */
+            font-size: 2em;
+            animation: float 3s ease-in-out infinite;
+        }
+        .heart:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+        .heart:nth-child(2) { top: 20%; right: 15%; animation-delay: 1s; }
+        .heart:nth-child(3) { bottom: 15%; left: 20%; animation-delay: 2s; }
+        .heart:nth-child(4) { bottom: 25%; right: 10%; animation-delay: 0.5s; }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .bow {
+            font-size: 4em;
+            margin: 20px 0;
+        }
+        .message {
+            background: #ffe4e1; /* Misty rose background for message */
+            padding: 20px;
+            border-radius: 15px;
+            border: 2px dashed #ffb3ba;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hearts">
+            <span class="heart">💖</span>
+            <span class="heart">💕</span>
+            <span class="heart">💗</span>
+            <span class="heart">💓</span>
+        </div>
+        <h1>🎀 Happy Birthday, Aali! 🎀</h1>
+        <p class="bow">🎀</p>
+        <div class="message">
+            <p>To my absolute favorite person in the whole wide world,</p>
+            <p>Happy Birthday! I am really happy na naging kabigan kita, I thought nga na wala akong ibang makakaclose ng ganto sa section natin dati🥹, but I was wrong kasi you became my friend, ikaw yung kabigan na dream ng lahat. I am very happy na 15 years old kana🥹 HAPPY HAPPY BIRTHDAY AALI!!!! 💕</p>
+        </div>
+        <p>🎉🥳🎂</p>
+    </div>
+</body>
+</html>
+
